@@ -1,0 +1,28 @@
+.steps {
+    padding-block: 80px;
+    .steps__items {
+        .steps__cards {
+            margin-top: 48px;
+            display: flex;
+            gap: 30px;
+            .card {
+                width: 330px;
+                padding: 10px 30px 30px;
+                background-color: var(--dark-gray);
+                border-radius: 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                .card__title {
+                    margin-top: 20px;
+                }
+                .card__text {
+                    text-align: center;
+                    margin-top: 10px;
+                }
+                @include up-animation
+            }
+        }
+    }
+}

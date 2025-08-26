@@ -1,0 +1,22 @@
+.browse {
+    padding-block: var(--padding-block-size);
+    .browse__items {
+        .browse__cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            margin-top: var(--margin-top-size);
+            gap: 30px;
+            .card {
+                background: var(--dark-gray);
+                border-radius: 20px;
+                h2 {
+                    margin: 25px;
+                    font-weight: 500;
+                    font-size: 22px;
+
+                }
+                @include up-animation
+            }
+        }
+    }
+}
